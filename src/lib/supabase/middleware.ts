@@ -8,6 +8,7 @@ const GET_USER_TIMEOUT_MS = 8000;
 function isPublicPath(path: string): boolean {
   if (
     path === "/" ||
+    path === "/app" ||
     path === "/robots.txt" ||
     path === "/sitemap.xml" ||
     path === "/manifest.webmanifest"

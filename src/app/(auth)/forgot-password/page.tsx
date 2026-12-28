@@ -34,7 +34,7 @@ export default function ForgotPasswordPage() {
       <div className="hero-blob" aria-hidden />
       <div className="relative z-10 mx-auto w-full max-w-md">
         <div className="mb-10">
-          <BrandMark href="/" size="md" />
+          <BrandMark href="/app" size="md" />
         </div>
         <h1 className="font-heading text-4xl">Forgot password</h1>
         <p className="mt-2 text-[var(--muted)]">

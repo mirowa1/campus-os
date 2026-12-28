@@ -201,7 +201,7 @@ export default function SignupPage() {
       </div>
       <div className="relative z-10 mx-auto w-full max-w-sm">
         <div className="mb-10 flex justify-center">
-          <Logo href="/" size="md" rotated withByline />
+          <Logo href="/app" size="md" rotated withByline />
         </div>
         <Suspense
           fallback={

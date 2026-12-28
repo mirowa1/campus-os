@@ -6,7 +6,7 @@ export default function manifest(): MetadataRoute.Manifest {
     short_name: "Coursework",
     description:
       "Upload your syllabus and get deadlines, grades, and what you need to stay on track.",
-    start_url: "/",
+    start_url: "/app",
     display: "standalone",
     background_color: "#0a0a0a",
     theme_color: "#0a0a0a",

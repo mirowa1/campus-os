@@ -14,7 +14,7 @@ export default function PrivacyPage() {
     <div className="flex min-h-screen flex-col">
       <header className="border-b border-[var(--line)]">
         <div className="mx-auto flex max-w-3xl items-center justify-between px-6 py-4">
-          <BrandMark href="/" size="sm" />
+          <BrandMark href="/app" size="sm" />
           <Link href="/login" className="btn btn-ghost text-xs">
             Log in
           </Link>

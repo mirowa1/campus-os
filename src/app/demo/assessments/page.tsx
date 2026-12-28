@@ -21,7 +21,7 @@ export default function DemoAssessmentsPage() {
       <div className="hero-blob" aria-hidden />
       <header className="relative z-40 border-b border-[var(--line)]">
         <div className="mx-auto flex max-w-3xl items-center justify-between gap-4 px-6 py-4">
-          <Logo href="/" size="sm" rotated={false} withByline={false} />
+          <Logo href="/app" size="sm" rotated={false} withByline={false} />
           <div className="flex items-center gap-3">
             <ThemeToggle />
             <Link href="/signup" className="btn btn-ghost text-xs">
