@@ -166,6 +166,34 @@ export default function BusinessHomePage() {
               />
             </div>
           </Link>
+          <a
+            href="https://onestep.coremaxsystems.com"
+            className="group mt-6 grid overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--bg-elevated)] transition-colors hover:border-[var(--accent)] md:grid-cols-2"
+          >
+            <div className="p-6 md:p-8">
+              <p className="text-sm font-medium text-[var(--accent)]">Routine app</p>
+              <h3 className="font-heading mt-2 text-xl font-semibold md:text-2xl">
+                CoreMax Systems One Step
+              </h3>
+              <p className="mt-3 text-sm leading-relaxed text-[var(--muted)]">
+                Your routine, one step at a time, with a hype man coach. Built for ADHD
+                brains. Free to try, no account needed.
+              </p>
+              <span className="btn btn-primary mt-6 inline-flex px-5 py-2.5 text-sm">
+                Try One Step
+              </span>
+            </div>
+            <div className="relative flex min-h-[220px] items-center justify-center bg-[#0b0d10]">
+              <Image
+                src="/landing/one-step-icon.png"
+                alt="One Step app icon"
+                width={160}
+                height={160}
+                className="rounded-3xl"
+                unoptimized
+              />
+            </div>
+          </a>
         </div>
       </section>
 
